@@ -1,9 +1,8 @@
 <h1>안녕하세요, 김민경입니다!</h1>
 
 <p>
-    대한민국에서 공부하고 있는 한양대학교 컴퓨터소프트웨어학부 학생입니다.<br/>
-    웹·백엔드 개발을 중심으로 AI와 데이터를 활용해 실제 서비스를 만드는 데 관심이 있습니다.
-    다양한 팀 프로젝트와 개발 경험을 통해 문제를 정의하고, 이를 구현 가능한 제품으로 만드는 과정을 배우고 있습니다.
+    웹·백엔드 개발을 중심으로 AI와 데이터를 활용한 서비스 개발에 관심이 있으며, CS 기반 지식도 함께 공부하고 있습니다.
+    다양한 프로젝트와 전공 과제를 통해 아이디어를 실제 동작하는 소프트웨어로 구현하는 경험을 쌓고 있습니다.
 </p>
 
 <h2>🛠 Tech Stack</h2>
@@ -13,7 +12,8 @@
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/>&nbsp;
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black"/>&nbsp;
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/>&nbsp;
-    <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>&nbsp;
+    <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
 </p>
 
 <h3>Web & Backend</h3>
@@ -36,8 +36,9 @@
     <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
 </p>
 
-<h3>Tools</h3>
+<h3>Systems & Tools</h3>
 <p>
+    <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>&nbsp;
     <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>&nbsp;
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </p>
@@ -78,13 +79,30 @@
     </li>
 </ul>
 
+<h2>💻 Coursework & Systems</h2>
+
+<h3>Operating Systems — Hanyang University</h3>
+<p>
+    xv6 기반의 RISC-V 운영체제를 직접 수정하며
+    프로세스 관리, CPU 스케줄링, 가상 메모리와 시스템 콜 등
+    운영체제의 핵심 개념을 구현 중심으로 학습했습니다.
+</p>
+
+<ul>
+    <li>Process management & CPU scheduling</li>
+    <li>Virtual memory & page management</li>
+    <li>Memory-mapped files (<code>mmap</code> / <code>munmap</code>)</li>
+    <li>System calls and kernel-level programming</li>
+    <li>C · xv6 · RISC-V · QEMU</li>
+</ul>
+
 <h2>📌 About Me</h2>
 
 <ul>
     <li>🎓 Hanyang University — Computer Software</li>
-    <li>🇰🇷 Based in South Korea</li>
-    <li>💻 Interested in Backend, AI-powered Applications, and Data</li>
-    <li>🌱 Currently expanding my experience through projects and hackathons</li>
+    <li>🇰🇷 Based in Seoul, South Korea</li>
+    <li>💻 Interested in Backend, AI-powered Applications, Data & Computer Systems</li>
+    <li>🌱 Building practical software through projects, hackathons and CS coursework</li>
 </ul>
 
 <!--
