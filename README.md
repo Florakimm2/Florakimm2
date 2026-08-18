@@ -53,7 +53,6 @@
         Backend · Database · Deployment / Next.js · TypeScript · Firebase · FastAPI
     </li>
     <br/>
-    
     <li>
         <a href="https://github.com/sunwoo2k/NHN_GAME-x-AI_Mirroring">
             <b>Mirroring</b>
@@ -62,7 +61,6 @@
         React · TypeScript · Vite · Node.js · OpenAI API
     </li>
     <br/>
-
     <li>
         <a href="https://github.com/Florakimm2/lecture-rag-agent">
             <b>Lecture RAG Agent</b>
@@ -71,7 +69,6 @@
         Python · Streamlit · LangChain · ChromaDB · OpenAI API
     </li>
     <br/>
-
     <li>
         <a href="https://github.com/Florakimm2/cpu-PIM-visualization">
             <b>PIM Patent Data Visualization</b>
